@@ -1,0 +1,14 @@
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# jangan pernah masuk repo
+*.db
+*.apk
+frida-server*
+log-*.txt
+*.log
+.env
