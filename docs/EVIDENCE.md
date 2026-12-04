@@ -3,7 +3,8 @@
 Tangkapan layar dari satu run berurutan di MuMu Player 12, akun Google Indonesia,
 4 Desember 2026.
 
-Semua nama akun, avatar, nomor kartu, dan order ID disensor atau tidak disertakan.
+Nama akun, avatar, empat digit terakhir metode bayar, dan order ID sudah disensor.
+Skrip sensor ada di [`../tools/sensor.ps1`](../tools/sensor.ps1).
 
 ---
 
@@ -47,15 +48,16 @@ membaca server. Ini yang bikin banyak orang mengira jalurnya gagal.
 
 ---
 
-## 3. Play → Langganan, setelah tahap 2
+## 3. Play → Langganan
 
 ![Play langganan](img/03-play-subscriptions.jpg)
 
 ```
 Aktif
 Google One
+Perubahan paket
 30 GB + Google AI Ultra (30 TB)
-Pembayaran berikutnya: Rp 3.413.500 pada 4 Jan 2027
+Pembayaran berikutnya: Rp 3.399.000 pada 4 Jan 2027
 ```
 
 Halaman ini membaca server. Status `Aktif` dengan Ultra tercantum berarti
@@ -63,29 +65,7 @@ langganan benar-benar terbentuk di sisi Google, bukan sekadar cache perangkat.
 
 ---
 
-## 4. Play → Kelola langganan, setelah tahap 3
-
-![Kelola langganan](img/04-play-manage.jpg)
-
-```
-Google One
-Google AI Ultra (30 TB)
-Pembayaran berikutnya: Rp 3.399.000 pada 4 Jan 2027
-
-Pemberitahuan — Perubahan paket
-Paket Anda akan berubah pada 4 Jan 2027
-
-Paket
-  • 30 GB — Berakhir pada 4 Jan 2027
-  • Google AI Ultra (30 TB)
-```
-
-`30 GB — Berakhir pada 4 Jan 2027` adalah cara Play menyatakan item yang dilepas:
-dicabut pada akhir siklus berjalan, bukan seketika.
-
----
-
-## 5. App Google One — tier resolve jadi Ultra
+## 4. App Google One — tier resolve jadi Ultra
 
 ![Google One app](img/05-google-one-app.jpg)
 
@@ -102,21 +82,6 @@ dilepas, barulah berubah jadi `Google AI Ultra` + `Kelola`.
 
 Kotak `Storage` yang menampilkan `Unable to load` adalah cache app untuk angka
 kuota, bukan status langganan.
-
----
-
-## 6. Penolakan yang jadi patokan
-
-![Tidak dapat mengubah paket](img/06-cannot-change-plan.jpg)
-
-```
-Error
-Kami tidak dapat mengubah paket langganan Anda. Kelola langganan
-```
-
-Dialog ini muncul sebelum billing dipanggil, jadi tidak ada `responseCode` di
-logcat. Dua penyebab yang terbukti: titik ganti menunjuk item yang tidak ada di
-langganan, atau menunjuk item utama yang tidak boleh diganti.
 
 ---
 
@@ -144,5 +109,3 @@ Bukti tahap 1 tersedia dalam bentuk angka saja:
 ```
 tahap 1 → purchaseState 0, autoRenewing true, dua item dalam satu langganan
 ```
-
-Bentuk data itu sama dengan yang terbaca di Play → Kelola langganan.

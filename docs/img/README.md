@@ -1,14 +1,18 @@
 ﻿# Screenshot
 
-Taruh 6 gambar di folder ini dengan nama:
+Empat gambar, semuanya sudah disensor. Jangan ganti tanpa menjalankan ulang
+`../tools/sensor.ps1`.
 
 ```text
-01-cashier-stage2.jpg
-02-cashier-stage3.jpg
-03-play-subscriptions.jpg
-04-play-manage.jpg
-05-google-one-app.jpg
-06-cannot-change-plan.jpg
-```n
-Sensor nama akun, avatar, nomor kartu, dan order ID sebelum upload.
+01-cashier-stage2.jpg       kasir tahap 2, add-on diganti Ultra
+02-cashier-stage3.jpg       kasir tahap 3, 30 GB dilepas
+03-play-subscriptions.jpg   Play > Langganan, status Aktif
+05-google-one-app.jpg       app Google One, paket Google AI Ultra
+```
 
+Sensor yang wajib ada di setiap gambar:
+
+- nama akun
+- avatar
+- empat digit terakhir metode bayar
+- order ID
