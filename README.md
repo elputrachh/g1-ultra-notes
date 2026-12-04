@@ -136,6 +136,23 @@ utama (item utama menentukan tier dan tidak bisa diganti).
 
 ---
 
+## Kalau tidak mau repot
+
+Repo ini catatan, bukan layanan. Tapi kalau kamu butuh hasilnya tanpa menjalani
+prosesnya:
+
+| | |
+|---|---|
+| **Akses undangan** | akun Google kamu sendiri, diundang ke keluarga Google One. Password tidak dipegang. Aktif 23–30 hari. |
+| **Akun siap pakai** | email + password diserahkan, langsung login. Aktif 23–30 hari. |
+| **Joki** | dikerjakan dari nol setelah order, akun diserahkan siap pakai. 30 hari penuh. |
+
+Garansi 1x24 jam sejak akses diterima. Slot terbatas 5 anggota per akun.
+
+Kontak: [WhatsApp](https://wa.me/6285904446460) · format pesan `PAKET / EMAIL`.
+
+---
+
 ## Lisensi dan kredit
 
 Teks dan dokumentasi: MIT (lihat [`LICENSE`](LICENSE)).
